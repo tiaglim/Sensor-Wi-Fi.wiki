@@ -17,6 +17,7 @@ uint32_t delayMS;
 
 // Atuador ServoMotor SG92R 
 #define SERVO 0
+
 Servo myservo;
   
 // Mensagem do Buffer
